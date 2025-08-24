@@ -1,0 +1,359 @@
+[
+  {
+    "id": "AssetRepoManager",
+    "type": "extension",
+    "name": "Asset Repo Manager",
+    "description": "Extension for SillyTavern.",
+    "url": "https://github.com/LenAnderson/SillyTavern-AssetRepoManager"
+  },
+  {
+    "id": "AutoFocus",
+    "type": "extension",
+    "name": "Auto Focus",
+    "description": "Extension for SillyTavern.",
+    "url": "https://github.com/LenAnderson/SillyTavern-AutoFocus"
+  },
+  {
+    "id": "CharacterCreator",
+    "type": "extension",
+    "name": "Character Creator",
+    "description": "Extension for SillyTavern.",
+    "url": "https://github.com/bmen25124/SillyTavern-Character-Creator"
+  },
+  {
+    "id": "ChatDrawer",
+    "type": "extension",
+    "name": "Chat Drawer",
+    "description": "Extension for SillyTavern.",
+    "url": "https://github.com/LenAnderson/SillyTavern-ChatDrawer"
+  },
+  {
+    "id": "TopInfoBar",
+    "type": "extension",
+    "name": "Top Info Bar",
+    "description": "Extension for SillyTavern.",
+    "url": "https://github.com/SillyTavern/Extension-TopInfoBar"
+  },
+  {
+    "id": "ChatPlus",
+    "type": "extension",
+    "name": "Chat Plus",
+    "description": "Extension for SillyTavern.",
+    "url": "https://github.com/SoFizzticated/SillyTavern-ChatPlus"
+  },
+  {
+    "id": "CodeMirror",
+    "type": "extension",
+    "name": "Code Mirror",
+    "description": "Extension for SillyTavern.",
+    "url": "https://github.com/SillyTavern/Extension-CodeMirror"
+  },
+  {
+    "id": "Codex",
+    "type": "extension",
+    "name": "Codex",
+    "description": "Extension for SillyTavern.",
+    "url": "https://github.com/LenAnderson/SillyTavern-Codex"
+  },
+  {
+    "id": "CssSnippets",
+    "type": "extension",
+    "name": "CSS Snippets",
+    "description": "Extension for SillyTavern.",
+    "url": "https://github.com/LenAnderson/SillyTavern-CssSnippets"
+  },
+  {
+    "id": "Everything",
+    "type": "extension",
+    "name": "Everything",
+    "description": "Extension for SillyTavern.",
+    "url": "https://github.com/LenAnderson/SillyTavern-Everything"
+  },
+  {
+    "id": "ExternalEditor",
+    "type": "extension",
+    "name": "External Editor",
+    "description": "Extension for SillyTavern.",
+    "url": "https://github.com/LenAnderson/SillyTavern-ExternalEditor"
+  },
+  {
+    "id": "FileExplorer",
+    "type": "extension",
+    "name": "File Explorer",
+    "description": "Extension for SillyTavern.",
+    "url": "https://github.com/LenAnderson/SillyTavern-FileExplorer"
+  },
+  {
+    "id": "FilesPluginAPI",
+    "type": "extension",
+    "name": "Files Plugin API",
+    "description": "Extension for SillyTavern.",
+    "url": "https://github.com/LenAnderson/SillyTavern-FilesPluginAPI"
+  },
+  {
+    "id": "GroupSendAs",
+    "type": "extension",
+    "name": "Group Send As",
+    "description": "Extension for SillyTavern.",
+    "url": "https://github.com/Cohee1207/SillyTavern-GroupSendAs"
+  },
+  {
+    "id": "GroupUtils",
+    "type": "extension",
+    "name": "Group Utils",
+    "description": "Extension for SillyTavern.",
+    "url": "https://github.com/DummyTBanana/st-group-utils"
+  },
+  {
+    "id": "InputHistory",
+    "type": "extension",
+    "name": "Input History",
+    "description": "Extension for SillyTavern.",
+    "url": "https://github.com/LenAnderson/SillyTavern-InputHistory"
+  },
+  {
+    "id": "Keyboard",
+    "type": "extension",
+    "name": "Keyboard",
+    "description": "Extension for SillyTavern.",
+    "url": "https://github.com/LenAnderson/SillyTavern-Keyboard"
+  },
+  {
+    "id": "LALib",
+    "type": "extension",
+    "name": "LALib",
+    "description": "Extension for SillyTavern.",
+    "url": "https://github.com/LenAnderson/SillyTavern-LALib"
+  },
+  {
+    "id": "LandingPage",
+    "type": "extension",
+    "name": "Landing Page",
+    "description": "Extension for SillyTavern.",
+    "url": "https://github.com/LenAnderson/SillyTavern-LandingPage"
+  },
+  {
+    "id": "LoreManager",
+    "type": "extension",
+    "name": "Lore Manager",
+    "description": "Extension for SillyTavern.",
+    "url": "https://gitgud.io/Monblant/sillytavern-loremanager"
+  },
+  {
+    "id": "MessageActions",
+    "type": "extension",
+    "name": "Message Actions",
+    "description": "Extension for SillyTavern.",
+    "url": "https://github.com/LenAnderson/SillyTavern-MessageActions"
+  },
+  {
+    "id": "MessageSwipes",
+    "type": "extension",
+    "name": "Message Swipes",
+    "description": "Extension for SillyTavern.",
+    "url": "https://gitgud.io/Monblant/sillytavern-messagesswipes"
+  },
+  {
+    "id": "MoreFlexibleContinues",
+    "type": "extension",
+    "name": "More Flexible Continues",
+    "description": "Extension for SillyTavern.",
+    "url": "https://github.com/LenAnderson/SillyTavern-MoreFlexibleContinues"
+  },
+  {
+    "id": "NotJustButtons",
+    "type": "extension",
+    "name": "Not Just Buttons",
+    "description": "Extension for SillyTavern.",
+    "url": "https://github.com/LenAnderson/SillyTavern-NotJustButtons"
+  },
+  {
+    "id": "Notebook",
+    "type": "extension",
+    "name": "Notebook",
+    "description": "Extension for SillyTavern.",
+    "url": "https://github.com/SillyTavern/Extension-Notebook"
+  },
+  {
+    "id": "PluginManager",
+    "type": "extension",
+    "name": "Plugin Manager",
+    "description": "Extension for SillyTavern.",
+    "url": "https://github.com/LenAnderson/SillyTavern-PluginManager"
+  },
+  {
+    "id": "Presence",
+    "type": "extension",
+    "name": "Presence",
+    "description": "Extension for SillyTavern.",
+    "url": "https://github.com/leandrojofre/SillyTavern-Presence.git"
+  },
+  {
+    "id": "PromptInspector",
+    "type": "extension",
+    "name": "Prompt Inspector",
+    "description": "Extension for SillyTavern.",
+    "url": "https://github.com/SillyTavern/Extension-PromptInspector"
+  },
+  {
+    "id": "QuickContextSize",
+    "type": "extension",
+    "name": "Quick Context Size",
+    "description": "Extension for SillyTavern.",
+    "url": "https://github.com/SillyTavern/Extension-QuickContextSize"
+  },
+  {
+    "id": "QuickPersona",
+    "type": "extension",
+    "name": "Quick Persona",
+    "description": "Extension for SillyTavern.",
+    "url": "https://github.com/SillyTavern/Extension-QuickPersona"
+  },
+  {
+    "id": "QuickRepliesDrawer",
+    "type": "extension",
+    "name": "Quick Replies Drawer",
+    "description": "Extension for SillyTavern.",
+    "url": "https://github.com/LenAnderson/SillyTavern-QuickRepliesDrawer"
+  },
+  {
+    "id": "QuickVars",
+    "type": "extension",
+    "name": "Quick Vars",
+    "description": "Extension for SillyTavern.",
+    "url": "https://gitgud.io/Minsk/sillytavern-quickvars/"
+  },
+  {
+    "id": "QvinkMemory",
+    "type": "extension",
+    "name": "Qvink Memory",
+    "description": "Extension for SillyTavern.",
+    "url": "https://github.com/qvink/qvink_memory.git"
+  },
+  {
+    "id": "ReMemory",
+    "type": "extension",
+    "name": "ReMemory",
+    "description": "Extension for SillyTavern.",
+    "url": "https://github.com/InspectorCaracal/SillyTavern-ReMemory"
+  },
+  {
+    "id": "SplitCloverQR",
+    "type": "extension",
+    "name": "Split Clover QR",
+    "description": "Extension for SillyTavern.",
+    "url": "https://rentry.org/splitcloverqr"
+  },
+  {
+    "id": "SimTracker",
+    "type": "extension",
+    "name": "Sim Tracker",
+    "description": "Extension for SillyTavern.",
+    "url": "https://github.com/prolix-oc/SillyTavern-SimTracker.git"
+  },
+  {
+    "id": "SimpleQRBarToggle",
+    "type": "extension",
+    "name": "Simple QR Bar Toggle",
+    "description": "Extension for SillyTavern.",
+    "url": "https://github.com/IceFog72/SillyTavern-SimpleQRBarToggle"
+  },
+  {
+    "id": "Sorcery",
+    "type": "extension",
+    "name": "Sorcery",
+    "description": "Extension for SillyTavern.",
+    "url": "https://github.com/p-e-w/sorcery"
+  },
+  {
+    "id": "SteppedThinking",
+    "type": "extension",
+    "name": "Stepped Thinking",
+    "description": "Extension for SillyTavern.",
+    "url": "https://github.com/cierru/st-stepped-thinking"
+  },
+  {
+    "id": "SuperObjective",
+    "type": "extension",
+    "name": "Super Objective",
+    "description": "Extension for SillyTavern.",
+    "url": "https://github.com/ForgottenGlory/ST-SuperObjective"
+  },
+  {
+    "id": "SwipeAnnotations",
+    "type": "extension",
+    "name": "Swipe Annotations",
+    "description": "Extension for SillyTavern.",
+    "url": "https://github.com/LenAnderson/SillyTavern-SwipeAnnotations"
+  },
+  {
+    "id": "Tooltips",
+    "type": "extension",
+    "name": "Tooltips",
+    "description": "Extension for SillyTavern.",
+    "url": "https://github.com/LenAnderson/SillyTavern-Tooltips"
+  },
+  {
+    "id": "TypingIndicator",
+    "type": "extension",
+    "name": "Typing Indicator",
+    "description": "Extension for SillyTavern.",
+    "url": "https://github.com/SillyTavern/Extension-TypingIndicator"
+  },
+  {
+    "id": "VariableViewer",
+    "type": "extension",
+    "name": "Variable Viewer",
+    "description": "Extension for SillyTavern.",
+    "url": "https://github.com/LenAnderson/SillyTavern-Variable-Viewer"
+  },
+  {
+    "id": "WIBulkMover",
+    "type": "extension",
+    "name": "WI Bulk Mover",
+    "description": "Extension for SillyTavern.",
+    "url": "https://github.com/leandrojofre/SillyTavern-WI-Bulk-Mover.git"
+  },
+  {
+    "id": "WordFrequency",
+    "type": "extension",
+    "name": "Word Frequency",
+    "description": "Extension for SillyTavern.",
+    "url": "https://github.com/LenAnderson/SillyTavern-WordFrequency"
+  },
+  {
+    "id": "WorldInfoRecommender",
+    "type": "extension",
+    "name": "World Info Recommender",
+    "description": "Extension for SillyTavern.",
+    "url": "https://github.com/bmen25124/SillyTavern-WorldInfo-Recommender"
+  },
+  {
+    "id": "WorldInfoInfo",
+    "type": "extension",
+    "name": "World Info Info",
+    "description": "Extension for SillyTavern.",
+    "url": "https://github.com/LenAnderson/SillyTavern-WorldInfoInfo"
+  },
+  {
+    "id": "WorldInfoMacros",
+    "type": "extension",
+    "name": "World Info Macros",
+    "description": "Extension for SillyTavern.",
+    "url": "https://github.com/LenAnderson/SillyTavern-WorldInfoMacros"
+  },
+  {
+    "id": "WorldInfoPresets",
+    "type": "extension",
+    "name": "World Info Presets",
+    "description": "Extension for SillyTavern.",
+    "url": "https://github.com/LenAnderson/SillyTavern-WorldInfoPresets"
+  },
+  {
+    "id": "WorldInfoDrawer",
+    "type": "extension",
+    "name": "World Info Drawer",
+    "description": "Extension for SillyTavern.",
+    "url": "https://github.com/LenAnderson/SillyTavern-WorldInfoDrawer"
+  }
+]
